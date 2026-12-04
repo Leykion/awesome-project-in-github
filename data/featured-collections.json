@@ -3138,82 +3138,6 @@
     "publishedAt": "2026-11-01T04:57:56.451Z"
   },
   {
-    "id": 199,
-    "title": "2026-11-30 本周上升最快 Top 10",
-    "slug": "weekly-rising-2026-11-30",
-    "description": "2026-11-30 周度最具增长势头的 AI 开源项目精选",
-    "coverEmoji": "🚀",
-    "collectionType": "weekly_digest",
-    "isPublished": true,
-    "isPinned": false,
-    "sortOrder": 0,
-    "repos": [
-      {
-        "repoId": 1153130349,
-        "fullName": "pingdotgg/t3code",
-        "editorialNote": "周星标增长 +52556",
-        "sortOrder": 1
-      },
-      {
-        "repoId": 1385896447,
-        "fullName": "Ebony-Vinyl/dsh-our-free-model",
-        "editorialNote": "周星标增长 +43076",
-        "sortOrder": 2
-      },
-      {
-        "repoId": 1273427276,
-        "fullName": "cloudflare/security-audit-skill",
-        "editorialNote": "周星标增长 +27928",
-        "sortOrder": 3
-      },
-      {
-        "repoId": 1161958643,
-        "fullName": "vercel-labs/agent-desktop",
-        "editorialNote": "周星标增长 +25694",
-        "sortOrder": 4
-      },
-      {
-        "repoId": 1097346685,
-        "fullName": "pbakaus/impeccable",
-        "editorialNote": "周星标增长 +24980",
-        "sortOrder": 5
-      },
-      {
-        "repoId": 162998479,
-        "fullName": "sherlock-project/sherlock",
-        "editorialNote": "周星标增长 +24380",
-        "sortOrder": 6
-      },
-      {
-        "repoId": 1331261687,
-        "fullName": "milind-soni/OpenMausBot",
-        "editorialNote": "周星标增长 +22104",
-        "sortOrder": 7
-      },
-      {
-        "repoId": 1222917575,
-        "fullName": "Nutlope/hallmark",
-        "editorialNote": "周星标增长 +21544",
-        "sortOrder": 8
-      },
-      {
-        "repoId": 1383809012,
-        "fullName": "yetone/magpie",
-        "editorialNote": "周星标增长 +18389",
-        "sortOrder": 9
-      },
-      {
-        "repoId": 1162099055,
-        "fullName": "Leonxlnx/taste-skill",
-        "editorialNote": "周星标增长 +18256",
-        "sortOrder": 10
-      }
-    ],
-    "createdAt": "2026-11-30T06:58:35.916Z",
-    "updatedAt": "2026-11-30T06:58:35.916Z",
-    "publishedAt": "2026-11-30T06:58:35.916Z"
-  },
-  {
     "id": 200,
     "title": "2026-12-01 本周上升最快 Top 10",
     "slug": "weekly-rising-2026-12-01",
@@ -3440,5 +3364,81 @@
     "createdAt": "2026-12-03T14:48:47.034Z",
     "updatedAt": "2026-12-03T14:48:47.034Z",
     "publishedAt": "2026-12-03T14:48:47.034Z"
+  },
+  {
+    "id": 203,
+    "title": "2026-12-04 本周上升最快 Top 10",
+    "slug": "weekly-rising-2026-12-04",
+    "description": "2026-12-04 周度最具增长势头的 AI 开源项目精选",
+    "coverEmoji": "🚀",
+    "collectionType": "weekly_digest",
+    "isPublished": true,
+    "isPinned": false,
+    "sortOrder": 0,
+    "repos": [
+      {
+        "repoId": 1153130349,
+        "fullName": "pingdotgg/t3code",
+        "editorialNote": "周星标增长 +45414",
+        "sortOrder": 1
+      },
+      {
+        "repoId": 1385896447,
+        "fullName": "Ebony-Vinyl/dsh-our-free-model",
+        "editorialNote": "周星标增长 +37714",
+        "sortOrder": 2
+      },
+      {
+        "repoId": 162998479,
+        "fullName": "sherlock-project/sherlock",
+        "editorialNote": "周星标增长 +25668",
+        "sortOrder": 3
+      },
+      {
+        "repoId": 1097346685,
+        "fullName": "pbakaus/impeccable",
+        "editorialNote": "周星标增长 +20719",
+        "sortOrder": 4
+      },
+      {
+        "repoId": 1331261687,
+        "fullName": "milind-soni/OpenMausBot",
+        "editorialNote": "周星标增长 +18938",
+        "sortOrder": 5
+      },
+      {
+        "repoId": 1061953414,
+        "fullName": "anthropics/skills",
+        "editorialNote": "周星标增长 +17590",
+        "sortOrder": 6
+      },
+      {
+        "repoId": 1383809012,
+        "fullName": "yetone/magpie",
+        "editorialNote": "周星标增长 +16764",
+        "sortOrder": 7
+      },
+      {
+        "repoId": 1162099055,
+        "fullName": "Leonxlnx/taste-skill",
+        "editorialNote": "周星标增长 +16271",
+        "sortOrder": 8
+      },
+      {
+        "repoId": 1161958643,
+        "fullName": "vercel-labs/agent-desktop",
+        "editorialNote": "周星标增长 +16052",
+        "sortOrder": 9
+      },
+      {
+        "repoId": 1222953295,
+        "fullName": "NVIDIA/auto-ontology",
+        "editorialNote": "周星标增长 +15608",
+        "sortOrder": 10
+      }
+    ],
+    "createdAt": "2026-12-04T13:19:55.444Z",
+    "updatedAt": "2026-12-04T13:19:55.444Z",
+    "publishedAt": "2026-12-04T13:19:55.444Z"
   }
 ]
