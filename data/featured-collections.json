@@ -3138,82 +3138,6 @@
     "publishedAt": "2026-11-01T04:57:56.451Z"
   },
   {
-    "id": 200,
-    "title": "2026-12-01 本周上升最快 Top 10",
-    "slug": "weekly-rising-2026-12-01",
-    "description": "2026-12-01 周度最具增长势头的 AI 开源项目精选",
-    "coverEmoji": "🚀",
-    "collectionType": "weekly_digest",
-    "isPublished": true,
-    "isPinned": false,
-    "sortOrder": 0,
-    "repos": [
-      {
-        "repoId": 1153130349,
-        "fullName": "pingdotgg/t3code",
-        "editorialNote": "周星标增长 +51651",
-        "sortOrder": 1
-      },
-      {
-        "repoId": 1385896447,
-        "fullName": "Ebony-Vinyl/dsh-our-free-model",
-        "editorialNote": "周星标增长 +40507",
-        "sortOrder": 2
-      },
-      {
-        "repoId": 1273427276,
-        "fullName": "cloudflare/security-audit-skill",
-        "editorialNote": "周星标增长 +26065",
-        "sortOrder": 3
-      },
-      {
-        "repoId": 162998479,
-        "fullName": "sherlock-project/sherlock",
-        "editorialNote": "周星标增长 +24620",
-        "sortOrder": 4
-      },
-      {
-        "repoId": 1161958643,
-        "fullName": "vercel-labs/agent-desktop",
-        "editorialNote": "周星标增长 +24253",
-        "sortOrder": 5
-      },
-      {
-        "repoId": 1097346685,
-        "fullName": "pbakaus/impeccable",
-        "editorialNote": "周星标增长 +22149",
-        "sortOrder": 6
-      },
-      {
-        "repoId": 1331261687,
-        "fullName": "milind-soni/OpenMausBot",
-        "editorialNote": "周星标增长 +20304",
-        "sortOrder": 7
-      },
-      {
-        "repoId": 1222917575,
-        "fullName": "Nutlope/hallmark",
-        "editorialNote": "周星标增长 +20258",
-        "sortOrder": 8
-      },
-      {
-        "repoId": 1061953414,
-        "fullName": "anthropics/skills",
-        "editorialNote": "周星标增长 +17538",
-        "sortOrder": 9
-      },
-      {
-        "repoId": 1383809012,
-        "fullName": "yetone/magpie",
-        "editorialNote": "周星标增长 +17361",
-        "sortOrder": 10
-      }
-    ],
-    "createdAt": "2026-12-01T01:28:12.935Z",
-    "updatedAt": "2026-12-01T01:28:12.935Z",
-    "publishedAt": "2026-12-01T01:28:12.935Z"
-  },
-  {
     "id": 201,
     "title": "2026-12-02 本周上升最快 Top 10",
     "slug": "weekly-rising-2026-12-02",
@@ -3440,5 +3364,81 @@
     "createdAt": "2026-12-04T13:19:55.444Z",
     "updatedAt": "2026-12-04T13:19:55.444Z",
     "publishedAt": "2026-12-04T13:19:55.444Z"
+  },
+  {
+    "id": 204,
+    "title": "2026-12-05 本周上升最快 Top 10",
+    "slug": "weekly-rising-2026-12-05",
+    "description": "2026-12-05 周度最具增长势头的 AI 开源项目精选",
+    "coverEmoji": "🚀",
+    "collectionType": "weekly_digest",
+    "isPublished": true,
+    "isPinned": false,
+    "sortOrder": 0,
+    "repos": [
+      {
+        "repoId": 1153130349,
+        "fullName": "pingdotgg/t3code",
+        "editorialNote": "周星标增长 +44283",
+        "sortOrder": 1
+      },
+      {
+        "repoId": 1385896447,
+        "fullName": "Ebony-Vinyl/dsh-our-free-model",
+        "editorialNote": "周星标增长 +36788",
+        "sortOrder": 2
+      },
+      {
+        "repoId": 162998479,
+        "fullName": "sherlock-project/sherlock",
+        "editorialNote": "周星标增长 +25867",
+        "sortOrder": 3
+      },
+      {
+        "repoId": 1097346685,
+        "fullName": "pbakaus/impeccable",
+        "editorialNote": "周星标增长 +20371",
+        "sortOrder": 4
+      },
+      {
+        "repoId": 1331261687,
+        "fullName": "milind-soni/OpenMausBot",
+        "editorialNote": "周星标增长 +18877",
+        "sortOrder": 5
+      },
+      {
+        "repoId": 1061953414,
+        "fullName": "anthropics/skills",
+        "editorialNote": "周星标增长 +17628",
+        "sortOrder": 6
+      },
+      {
+        "repoId": 1383809012,
+        "fullName": "yetone/magpie",
+        "editorialNote": "周星标增长 +16579",
+        "sortOrder": 7
+      },
+      {
+        "repoId": 1162099055,
+        "fullName": "Leonxlnx/taste-skill",
+        "editorialNote": "周星标增长 +16149",
+        "sortOrder": 8
+      },
+      {
+        "repoId": 1222953295,
+        "fullName": "NVIDIA/auto-ontology",
+        "editorialNote": "周星标增长 +15591",
+        "sortOrder": 9
+      },
+      {
+        "repoId": 1217040185,
+        "fullName": "tashfeenahmed/freellmapi",
+        "editorialNote": "周星标增长 +15143",
+        "sortOrder": 10
+      }
+    ],
+    "createdAt": "2026-12-05T06:36:09.887Z",
+    "updatedAt": "2026-12-05T06:36:09.887Z",
+    "publishedAt": "2026-12-05T06:36:09.887Z"
   }
 ]
