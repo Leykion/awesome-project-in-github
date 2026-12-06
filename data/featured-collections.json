@@ -3138,82 +3138,6 @@
     "publishedAt": "2026-11-01T04:57:56.451Z"
   },
   {
-    "id": 201,
-    "title": "2026-12-02 本周上升最快 Top 10",
-    "slug": "weekly-rising-2026-12-02",
-    "description": "2026-12-02 周度最具增长势头的 AI 开源项目精选",
-    "coverEmoji": "🚀",
-    "collectionType": "weekly_digest",
-    "isPublished": true,
-    "isPinned": false,
-    "sortOrder": 0,
-    "repos": [
-      {
-        "repoId": 1153130349,
-        "fullName": "pingdotgg/t3code",
-        "editorialNote": "周星标增长 +49700",
-        "sortOrder": 1
-      },
-      {
-        "repoId": 1385896447,
-        "fullName": "Ebony-Vinyl/dsh-our-free-model",
-        "editorialNote": "周星标增长 +39629",
-        "sortOrder": 2
-      },
-      {
-        "repoId": 1273427276,
-        "fullName": "cloudflare/security-audit-skill",
-        "editorialNote": "周星标增长 +25473",
-        "sortOrder": 3
-      },
-      {
-        "repoId": 162998479,
-        "fullName": "sherlock-project/sherlock",
-        "editorialNote": "周星标增长 +24973",
-        "sortOrder": 4
-      },
-      {
-        "repoId": 1097346685,
-        "fullName": "pbakaus/impeccable",
-        "editorialNote": "周星标增长 +21714",
-        "sortOrder": 5
-      },
-      {
-        "repoId": 1161958643,
-        "fullName": "vercel-labs/agent-desktop",
-        "editorialNote": "周星标增长 +21499",
-        "sortOrder": 6
-      },
-      {
-        "repoId": 1222917575,
-        "fullName": "Nutlope/hallmark",
-        "editorialNote": "周星标增长 +20003",
-        "sortOrder": 7
-      },
-      {
-        "repoId": 1331261687,
-        "fullName": "milind-soni/OpenMausBot",
-        "editorialNote": "周星标增长 +19783",
-        "sortOrder": 8
-      },
-      {
-        "repoId": 1061953414,
-        "fullName": "anthropics/skills",
-        "editorialNote": "周星标增长 +17593",
-        "sortOrder": 9
-      },
-      {
-        "repoId": 1177402105,
-        "fullName": "heygen-com/hyperframes",
-        "editorialNote": "周星标增长 +17361",
-        "sortOrder": 10
-      }
-    ],
-    "createdAt": "2026-12-02T10:31:21.817Z",
-    "updatedAt": "2026-12-02T10:31:21.817Z",
-    "publishedAt": "2026-12-02T10:31:21.817Z"
-  },
-  {
     "id": 202,
     "title": "2026-12-03 本周上升最快 Top 10",
     "slug": "weekly-rising-2026-12-03",
@@ -3440,5 +3364,711 @@
     "createdAt": "2026-12-05T06:36:09.887Z",
     "updatedAt": "2026-12-05T06:36:09.887Z",
     "publishedAt": "2026-12-05T06:36:09.887Z"
+  },
+  {
+    "id": 205,
+    "title": "2026-12-06 本周上升最快 Top 10",
+    "slug": "weekly-rising-2026-12-06",
+    "description": "2026-12-06 周度最具增长势头的 AI 开源项目精选",
+    "coverEmoji": "🚀",
+    "collectionType": "weekly_digest",
+    "isPublished": true,
+    "isPinned": false,
+    "sortOrder": 0,
+    "repos": [
+      {
+        "repoId": 1153130349,
+        "fullName": "pingdotgg/t3code",
+        "editorialNote": "周星标增长 +43200",
+        "sortOrder": 1
+      },
+      {
+        "repoId": 1385896447,
+        "fullName": "Ebony-Vinyl/dsh-our-free-model",
+        "editorialNote": "周星标增长 +35391",
+        "sortOrder": 2
+      },
+      {
+        "repoId": 162998479,
+        "fullName": "sherlock-project/sherlock",
+        "editorialNote": "周星标增长 +25862",
+        "sortOrder": 3
+      },
+      {
+        "repoId": 1097346685,
+        "fullName": "pbakaus/impeccable",
+        "editorialNote": "周星标增长 +19302",
+        "sortOrder": 4
+      },
+      {
+        "repoId": 1331261687,
+        "fullName": "milind-soni/OpenMausBot",
+        "editorialNote": "周星标增长 +18546",
+        "sortOrder": 5
+      },
+      {
+        "repoId": 1061953414,
+        "fullName": "anthropics/skills",
+        "editorialNote": "周星标增长 +17641",
+        "sortOrder": 6
+      },
+      {
+        "repoId": 1383809012,
+        "fullName": "yetone/magpie",
+        "editorialNote": "周星标增长 +16153",
+        "sortOrder": 7
+      },
+      {
+        "repoId": 1162099055,
+        "fullName": "Leonxlnx/taste-skill",
+        "editorialNote": "周星标增长 +15929",
+        "sortOrder": 8
+      },
+      {
+        "repoId": 1217040185,
+        "fullName": "tashfeenahmed/freellmapi",
+        "editorialNote": "周星标增长 +15047",
+        "sortOrder": 9
+      },
+      {
+        "repoId": 1183888342,
+        "fullName": "stablyai/orca",
+        "editorialNote": "周星标增长 +14537",
+        "sortOrder": 10
+      }
+    ],
+    "createdAt": "2026-12-06T06:22:38.716Z",
+    "updatedAt": "2026-12-06T06:22:38.716Z",
+    "publishedAt": "2026-12-06T06:22:38.716Z"
+  },
+  {
+    "id": 206,
+    "title": "2026-12 LLM Frameworks Top 10",
+    "slug": "category-top-llm-frameworks-2026-12",
+    "description": "2026-12 LLM Frameworks 分类最佳 AI 开源项目",
+    "coverEmoji": "🔗",
+    "collectionType": "category_top",
+    "isPublished": true,
+    "isPinned": false,
+    "sortOrder": 1,
+    "repos": [
+      {
+        "repoId": 1387586059,
+        "fullName": "n8n-io/nod",
+        "editorialNote": null,
+        "sortOrder": 1
+      },
+      {
+        "repoId": 1063641074,
+        "fullName": "a2ui-project/a2ui",
+        "editorialNote": null,
+        "sortOrder": 2
+      },
+      {
+        "repoId": 787076358,
+        "fullName": "firecrawl/firecrawl",
+        "editorialNote": null,
+        "sortOrder": 3
+      },
+      {
+        "repoId": 741450201,
+        "fullName": "Marker-Inc-Korea/AutoRAG",
+        "editorialNote": null,
+        "sortOrder": 4
+      },
+      {
+        "repoId": 1133141258,
+        "fullName": "Tracer-Cloud/opensre",
+        "editorialNote": null,
+        "sortOrder": 5
+      },
+      {
+        "repoId": 1368596582,
+        "fullName": "google/elephant-goldfish-model",
+        "editorialNote": null,
+        "sortOrder": 6
+      },
+      {
+        "repoId": 897268988,
+        "fullName": "thesysdev/openui",
+        "editorialNote": null,
+        "sortOrder": 7
+      },
+      {
+        "repoId": 155220641,
+        "fullName": "huggingface/transformers",
+        "editorialNote": null,
+        "sortOrder": 8
+      },
+      {
+        "repoId": 834369920,
+        "fullName": "jingyaogong/minimind",
+        "editorialNote": null,
+        "sortOrder": 9
+      },
+      {
+        "repoId": 575321313,
+        "fullName": "langbot-app/LangBot",
+        "editorialNote": null,
+        "sortOrder": 10
+      }
+    ],
+    "createdAt": "2026-12-06T06:22:38.716Z",
+    "updatedAt": "2026-12-06T06:22:38.716Z",
+    "publishedAt": "2026-12-06T06:22:38.716Z"
+  },
+  {
+    "id": 207,
+    "title": "2026-12 Vector Databases Top 10",
+    "slug": "category-top-vector-databases-2026-12",
+    "description": "2026-12 Vector Databases 分类最佳 AI 开源项目",
+    "coverEmoji": "🗄️",
+    "collectionType": "category_top",
+    "isPublished": true,
+    "isPinned": false,
+    "sortOrder": 2,
+    "repos": [
+      {
+        "repoId": 81227005,
+        "fullName": "facebookresearch/faiss",
+        "editorialNote": null,
+        "sortOrder": 1
+      },
+      {
+        "repoId": 511691380,
+        "fullName": "lance-format/lance",
+        "editorialNote": null,
+        "sortOrder": 2
+      },
+      {
+        "repoId": 208728772,
+        "fullName": "milvus-io/milvus",
+        "editorialNote": null,
+        "sortOrder": 3
+      },
+      {
+        "repoId": 660776503,
+        "fullName": "paradedb/paradedb",
+        "editorialNote": null,
+        "sortOrder": 4
+      },
+      {
+        "repoId": 268163609,
+        "fullName": "qdrant/qdrant",
+        "editorialNote": null,
+        "sortOrder": 5
+      },
+      {
+        "repoId": 55072677,
+        "fullName": "weaviate/weaviate",
+        "editorialNote": null,
+        "sortOrder": 6
+      },
+      {
+        "repoId": 546206616,
+        "fullName": "chroma-core/chroma",
+        "editorialNote": null,
+        "sortOrder": 7
+      },
+      {
+        "repoId": 130688011,
+        "fullName": "meilisearch/meilisearch",
+        "editorialNote": null,
+        "sortOrder": 8
+      },
+      {
+        "repoId": 1128123594,
+        "fullName": "volcengine/OpenViking",
+        "editorialNote": null,
+        "sortOrder": 9
+      },
+      {
+        "repoId": 607441698,
+        "fullName": "lancedb/lancedb",
+        "editorialNote": null,
+        "sortOrder": 10
+      }
+    ],
+    "createdAt": "2026-12-06T06:22:38.716Z",
+    "updatedAt": "2026-12-06T06:22:38.716Z",
+    "publishedAt": "2026-12-06T06:22:38.716Z"
+  },
+  {
+    "id": 208,
+    "title": "2026-12 AI Agents Top 10",
+    "slug": "category-top-ai-agents-2026-12",
+    "description": "2026-12 AI Agents 分类最佳 AI 开源项目",
+    "coverEmoji": "🤖",
+    "collectionType": "category_top",
+    "isPublished": true,
+    "isPinned": false,
+    "sortOrder": 3,
+    "repos": [
+      {
+        "repoId": 643445235,
+        "fullName": "lobehub/lobehub",
+        "editorialNote": null,
+        "sortOrder": 1
+      },
+      {
+        "repoId": 1153130349,
+        "fullName": "pingdotgg/t3code",
+        "editorialNote": null,
+        "sortOrder": 2
+      },
+      {
+        "repoId": 979392131,
+        "fullName": "ag-ui-protocol/ag-ui",
+        "editorialNote": null,
+        "sortOrder": 3
+      },
+      {
+        "repoId": 1332781509,
+        "fullName": "elie222/rakazo",
+        "editorialNote": null,
+        "sortOrder": 4
+      },
+      {
+        "repoId": 1118085970,
+        "fullName": "opensandbox-group/OpenSandbox",
+        "editorialNote": null,
+        "sortOrder": 5
+      },
+      {
+        "repoId": 1183888342,
+        "fullName": "stablyai/orca",
+        "editorialNote": null,
+        "sortOrder": 6
+      },
+      {
+        "repoId": 1336502227,
+        "fullName": "CopilotKit/OpenBot",
+        "editorialNote": null,
+        "sortOrder": 7
+      },
+      {
+        "repoId": 1332461149,
+        "fullName": "nightly-labs/openbot",
+        "editorialNote": null,
+        "sortOrder": 8
+      },
+      {
+        "repoId": 1331261687,
+        "fullName": "milind-soni/OpenMausBot",
+        "editorialNote": null,
+        "sortOrder": 9
+      },
+      {
+        "repoId": 1163834030,
+        "fullName": "CloakHQ/CloakBrowser",
+        "editorialNote": null,
+        "sortOrder": 10
+      }
+    ],
+    "createdAt": "2026-12-06T06:22:38.716Z",
+    "updatedAt": "2026-12-06T06:22:38.716Z",
+    "publishedAt": "2026-12-06T06:22:38.716Z"
+  },
+  {
+    "id": 209,
+    "title": "2026-12 MLOps & Evaluation Top 10",
+    "slug": "category-top-mlops-evaluation-2026-12",
+    "description": "2026-12 MLOps & Evaluation 分类最佳 AI 开源项目",
+    "coverEmoji": "📊",
+    "collectionType": "category_top",
+    "isPublished": true,
+    "isPinned": false,
+    "sortOrder": 4,
+    "repos": [
+      {
+        "repoId": 633927609,
+        "fullName": "promptfoo/promptfoo",
+        "editorialNote": null,
+        "sortOrder": 1
+      },
+      {
+        "repoId": 136202695,
+        "fullName": "mlflow/mlflow",
+        "editorialNote": null,
+        "sortOrder": 2
+      },
+      {
+        "repoId": 642497346,
+        "fullName": "langfuse/langfuse",
+        "editorialNote": null,
+        "sortOrder": 3
+      },
+      {
+        "repoId": 395140743,
+        "fullName": "skypilot-org/skypilot",
+        "editorialNote": null,
+        "sortOrder": 4
+      },
+      {
+        "repoId": 208145128,
+        "fullName": "iree-org/iree",
+        "editorialNote": null,
+        "sortOrder": 5
+      },
+      {
+        "repoId": 987976055,
+        "fullName": "NVIDIA-NeMo/Automodel",
+        "editorialNote": null,
+        "sortOrder": 6
+      },
+      {
+        "repoId": 689299900,
+        "fullName": "langwatch/langwatch",
+        "editorialNote": null,
+        "sortOrder": 7
+      },
+      {
+        "repoId": 638951438,
+        "fullName": "comet-ml/opik",
+        "editorialNote": null,
+        "sortOrder": 8
+      },
+      {
+        "repoId": 790916393,
+        "fullName": "NVIDIA/Model-Optimizer",
+        "editorialNote": null,
+        "sortOrder": 9
+      },
+      {
+        "repoId": 100982449,
+        "fullName": "argoproj/argo-workflows",
+        "editorialNote": null,
+        "sortOrder": 10
+      }
+    ],
+    "createdAt": "2026-12-06T06:22:38.716Z",
+    "updatedAt": "2026-12-06T06:22:38.716Z",
+    "publishedAt": "2026-12-06T06:22:38.716Z"
+  },
+  {
+    "id": 210,
+    "title": "2026-12 Model Serving Top 10",
+    "slug": "category-top-model-serving-2026-12",
+    "description": "2026-12 Model Serving 分类最佳 AI 开源项目",
+    "coverEmoji": "⚡",
+    "collectionType": "category_top",
+    "isPublished": true,
+    "isPinned": false,
+    "sortOrder": 5,
+    "repos": [
+      {
+        "repoId": 1217040185,
+        "fullName": "tashfeenahmed/freellmapi",
+        "editorialNote": null,
+        "sortOrder": 1
+      },
+      {
+        "repoId": 612354784,
+        "fullName": "ggml-org/llama.cpp",
+        "editorialNote": null,
+        "sortOrder": 2
+      },
+      {
+        "repoId": 1217128906,
+        "fullName": "google/agentmesh",
+        "editorialNote": null,
+        "sortOrder": 3
+      },
+      {
+        "repoId": 1385946301,
+        "fullName": "Niko1221/Strata",
+        "editorialNote": null,
+        "sortOrder": 4
+      },
+      {
+        "repoId": 599547518,
+        "fullName": "vllm-project/vllm",
+        "editorialNote": null,
+        "sortOrder": 5
+      },
+      {
+        "repoId": 740303686,
+        "fullName": "sgl-project/sglang",
+        "editorialNote": null,
+        "sortOrder": 6
+      },
+      {
+        "repoId": 1267145484,
+        "fullName": "magnitudedev/magnitude",
+        "editorialNote": null,
+        "sortOrder": 7
+      },
+      {
+        "repoId": 807305060,
+        "fullName": "LMCache/LMCache",
+        "editorialNote": null,
+        "sortOrder": 8
+      },
+      {
+        "repoId": 924058625,
+        "fullName": "vllm-project/vllm-ascend",
+        "editorialNote": null,
+        "sortOrder": 9
+      },
+      {
+        "repoId": 799049436,
+        "fullName": "gpustack/gpustack",
+        "editorialNote": null,
+        "sortOrder": 10
+      }
+    ],
+    "createdAt": "2026-12-06T06:22:38.716Z",
+    "updatedAt": "2026-12-06T06:22:38.716Z",
+    "publishedAt": "2026-12-06T06:22:38.716Z"
+  },
+  {
+    "id": 211,
+    "title": "2026-12 AI Dev Tools Top 10",
+    "slug": "category-top-ai-dev-tools-2026-12",
+    "description": "2026-12 AI Dev Tools 分类最佳 AI 开源项目",
+    "coverEmoji": "🛠️",
+    "collectionType": "category_top",
+    "isPublished": true,
+    "isPinned": false,
+    "sortOrder": 6,
+    "repos": [
+      {
+        "repoId": 1008713177,
+        "fullName": "QwenLM/qwen-code",
+        "editorialNote": null,
+        "sortOrder": 1
+      },
+      {
+        "repoId": 1356077516,
+        "fullName": "kajisho5/ffmpeg-skill",
+        "editorialNote": null,
+        "sortOrder": 2
+      },
+      {
+        "repoId": 1266797999,
+        "fullName": "DietrichGebert/ponytail",
+        "editorialNote": null,
+        "sortOrder": 3
+      },
+      {
+        "repoId": 1383809012,
+        "fullName": "yetone/magpie",
+        "editorialNote": null,
+        "sortOrder": 4
+      },
+      {
+        "repoId": 1097346685,
+        "fullName": "pbakaus/impeccable",
+        "editorialNote": null,
+        "sortOrder": 5
+      },
+      {
+        "repoId": 1161958643,
+        "fullName": "vercel-labs/agent-desktop",
+        "editorialNote": null,
+        "sortOrder": 6
+      },
+      {
+        "repoId": 1134543109,
+        "fullName": "vercel-labs/skills",
+        "editorialNote": null,
+        "sortOrder": 7
+      },
+      {
+        "repoId": 1132001614,
+        "fullName": "vercel-labs/agent-browser",
+        "editorialNote": null,
+        "sortOrder": 8
+      },
+      {
+        "repoId": 1201173969,
+        "fullName": "JuliusBrussee/caveman",
+        "editorialNote": null,
+        "sortOrder": 9
+      },
+      {
+        "repoId": 944414751,
+        "fullName": "ahujasid/mcp-for-blender",
+        "editorialNote": null,
+        "sortOrder": 10
+      }
+    ],
+    "createdAt": "2026-12-06T06:22:38.716Z",
+    "updatedAt": "2026-12-06T06:22:38.716Z",
+    "publishedAt": "2026-12-06T06:22:38.716Z"
+  },
+  {
+    "id": 212,
+    "title": "2026-12 Multimodal Top 10",
+    "slug": "category-top-multimodal-2026-12",
+    "description": "2026-12 Multimodal 分类最佳 AI 开源项目",
+    "coverEmoji": "👁️",
+    "collectionType": "category_top",
+    "isPublished": true,
+    "isPinned": false,
+    "sortOrder": 7,
+    "repos": [
+      {
+        "repoId": 153097643,
+        "fullName": "openvinotoolkit/openvino",
+        "editorialNote": null,
+        "sortOrder": 1
+      },
+      {
+        "repoId": 638513786,
+        "fullName": "Anil-matcha/Open-Generative-AI",
+        "editorialNote": null,
+        "sortOrder": 2
+      },
+      {
+        "repoId": 541269386,
+        "fullName": "ggml-org/whisper.cpp",
+        "editorialNote": null,
+        "sortOrder": 3
+      },
+      {
+        "repoId": 569959091,
+        "fullName": "modelscope/FunASR",
+        "editorialNote": null,
+        "sortOrder": 4
+      },
+      {
+        "repoId": 589831718,
+        "fullName": "Comfy-Org/ComfyUI",
+        "editorialNote": null,
+        "sortOrder": 5
+      },
+      {
+        "repoId": 535360445,
+        "fullName": "ultralytics/ultralytics",
+        "editorialNote": null,
+        "sortOrder": 6
+      },
+      {
+        "repoId": 677953180,
+        "fullName": "leejet/stable-diffusion.cpp",
+        "editorialNote": null,
+        "sortOrder": 7
+      },
+      {
+        "repoId": 479289739,
+        "fullName": "rerun-io/rerun",
+        "editorialNote": null,
+        "sortOrder": 8
+      },
+      {
+        "repoId": 571613891,
+        "fullName": "roboflow/supervision",
+        "editorialNote": null,
+        "sortOrder": 9
+      },
+      {
+        "repoId": 525592995,
+        "fullName": "invoke-ai/InvokeAI",
+        "editorialNote": null,
+        "sortOrder": 10
+      }
+    ],
+    "createdAt": "2026-12-06T06:22:38.716Z",
+    "updatedAt": "2026-12-06T06:22:38.716Z",
+    "publishedAt": "2026-12-06T06:22:38.716Z"
+  },
+  {
+    "id": 213,
+    "title": "2026-12 Datasets & Benchmarks Top 10",
+    "slug": "category-top-datasets-benchmarks-2026-12",
+    "description": "2026-12 Datasets & Benchmarks 分类最佳 AI 开源项目",
+    "coverEmoji": "📋",
+    "collectionType": "category_top",
+    "isPublished": true,
+    "isPinned": false,
+    "sortOrder": 8,
+    "repos": [
+      {
+        "repoId": 976921297,
+        "fullName": "asgeirtj/system_prompts_leaks",
+        "editorialNote": null,
+        "sortOrder": 1
+      }
+    ],
+    "createdAt": "2026-12-06T06:22:38.716Z",
+    "updatedAt": "2026-12-06T06:22:38.716Z",
+    "publishedAt": "2026-12-06T06:22:38.716Z"
+  },
+  {
+    "id": 214,
+    "title": "2026-12 AI Applications Top 10",
+    "slug": "category-top-ai-applications-2026-12",
+    "description": "2026-12 AI Applications 分类最佳 AI 开源项目",
+    "coverEmoji": "💡",
+    "collectionType": "category_top",
+    "isPublished": true,
+    "isPinned": false,
+    "sortOrder": 9,
+    "repos": [
+      {
+        "repoId": 1131513930,
+        "fullName": "ZhuLinsen/daily_stock_analysis",
+        "editorialNote": null,
+        "sortOrder": 1
+      },
+      {
+        "repoId": 1140843380,
+        "fullName": "mvanhorn/last30days-skill",
+        "editorialNote": null,
+        "sortOrder": 2
+      },
+      {
+        "repoId": 725205304,
+        "fullName": "unslothai/unsloth",
+        "editorialNote": null,
+        "sortOrder": 3
+      },
+      {
+        "repoId": 1308856749,
+        "fullName": "HD838A/remote-mic-app",
+        "editorialNote": null,
+        "sortOrder": 4
+      },
+      {
+        "repoId": 1052845083,
+        "fullName": "danielmiessler/LifeOS",
+        "editorialNote": null,
+        "sortOrder": 5
+      },
+      {
+        "repoId": 600596928,
+        "fullName": "LibreChat-AI/LibreChat",
+        "editorialNote": null,
+        "sortOrder": 6
+      },
+      {
+        "repoId": 771350543,
+        "fullName": "Canner/WrenAI",
+        "editorialNote": null,
+        "sortOrder": 7
+      },
+      {
+        "repoId": 1196974400,
+        "fullName": "AtomicBot-ai/Atomic-Chat",
+        "editorialNote": null,
+        "sortOrder": 8
+      },
+      {
+        "repoId": 912559512,
+        "fullName": "simstudioai/sim",
+        "editorialNote": null,
+        "sortOrder": 9
+      },
+      {
+        "repoId": 614765452,
+        "fullName": "Significant-Gravitas/AutoGPT",
+        "editorialNote": null,
+        "sortOrder": 10
+      }
+    ],
+    "createdAt": "2026-12-06T06:22:38.716Z",
+    "updatedAt": "2026-12-06T06:22:38.716Z",
+    "publishedAt": "2026-12-06T06:22:38.716Z"
   }
 ]
