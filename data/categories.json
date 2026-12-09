@@ -9,17 +9,17 @@
     "topRepos": [
       {
         "fullName": "firecrawl/firecrawl",
-        "stars": 218372,
-        "starsGained": 19316
+        "stars": 218520,
+        "starsGained": 19432
       },
       {
         "fullName": "ollama/ollama",
-        "stars": 189638,
-        "starsGained": 4205
+        "stars": 189698,
+        "starsGained": 4229
       },
       {
         "fullName": "langflow-ai/langflow",
-        "stars": 157166,
+        "stars": 157179,
         "starsGained": 0
       }
     ]
@@ -34,17 +34,17 @@
     "topRepos": [
       {
         "fullName": "meilisearch/meilisearch",
-        "stars": 60173,
+        "stars": 60174,
         "starsGained": 0
       },
       {
         "fullName": "milvus-io/milvus",
-        "stars": 46833,
+        "stars": 46837,
         "starsGained": 0
       },
       {
         "fullName": "volcengine/OpenViking",
-        "stars": 43388,
+        "stars": 43415,
         "starsGained": 0
       }
     ]
@@ -55,21 +55,21 @@
     "description": "自主代理框架和多代理编排系统",
     "icon": "🤖",
     "sortOrder": 3,
-    "repoCount": 207,
+    "repoCount": 208,
     "topRepos": [
       {
         "fullName": "NousResearch/hermes-agent",
-        "stars": 269338,
+        "stars": 269496,
         "starsGained": 0
       },
       {
         "fullName": "stablyai/orca",
-        "stars": 166343,
-        "starsGained": 15894
+        "stars": 168080,
+        "starsGained": 17137
       },
       {
         "fullName": "anthropics/claude-code",
-        "stars": 158530,
+        "stars": 158593,
         "starsGained": 0
       }
     ]
@@ -84,17 +84,17 @@
     "topRepos": [
       {
         "fullName": "tensorflow/tensorflow",
-        "stars": 201456,
+        "stars": 201466,
         "starsGained": 0
       },
       {
         "fullName": "scikit-learn/scikit-learn",
-        "stars": 68536,
+        "stars": 68544,
         "starsGained": 0
       },
       {
         "fullName": "ifixai-ai/iFixAi",
-        "stars": 47524,
+        "stars": 47519,
         "starsGained": 0
       }
     ]
@@ -109,18 +109,18 @@
     "topRepos": [
       {
         "fullName": "ggml-org/llama.cpp",
-        "stars": 138285,
-        "starsGained": 5764
+        "stars": 138404,
+        "starsGained": 5822
       },
       {
         "fullName": "vllm-project/vllm",
-        "stars": 98511,
-        "starsGained": 98
+        "stars": 98545,
+        "starsGained": 100
       },
       {
         "fullName": "Niko1221/Strata",
-        "stars": 57715,
-        "starsGained": 1879
+        "stars": 58315,
+        "starsGained": 1758
       }
     ]
   },
@@ -134,18 +134,18 @@
     "topRepos": [
       {
         "fullName": "morluto/rea",
-        "stars": 493669,
+        "stars": 494176,
         "starsGained": 0
       },
       {
         "fullName": "openclaw/openclaw",
-        "stars": 395870,
-        "starsGained": 137
+        "stars": 395905,
+        "starsGained": 132
       },
       {
         "fullName": "obra/superpowers",
-        "stars": 335013,
-        "starsGained": 24541
+        "stars": 335212,
+        "starsGained": 24572
       }
     ]
   },
@@ -159,17 +159,17 @@
     "topRepos": [
       {
         "fullName": "huggingface/transformers",
-        "stars": 169763,
+        "stars": 169796,
         "starsGained": 0
       },
       {
         "fullName": "Comfy-Org/ComfyUI",
-        "stars": 150528,
+        "stars": 150600,
         "starsGained": 0
       },
       {
         "fullName": "opencv/opencv",
-        "stars": 91916,
+        "stars": 91930,
         "starsGained": 0
       }
     ]
@@ -184,7 +184,7 @@
     "topRepos": [
       {
         "fullName": "asgeirtj/system_prompts_leaks",
-        "stars": 74295,
+        "stars": 74311,
         "starsGained": 0
       }
     ]
@@ -199,17 +199,17 @@
     "topRepos": [
       {
         "fullName": "n8n-io/n8n",
-        "stars": 213543,
+        "stars": 213604,
         "starsGained": 0
       },
       {
         "fullName": "Significant-Gravitas/AutoGPT",
-        "stars": 188374,
+        "stars": 188385,
         "starsGained": 0
       },
       {
         "fullName": "f/prompts.chat",
-        "stars": 179556,
+        "stars": 179613,
         "starsGained": 0
       }
     ]
