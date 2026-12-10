@@ -5,21 +5,21 @@
     "description": "构建 LLM 驱动应用的框架和库，包括 Chain、Agent、RAG 管道",
     "icon": "🔗",
     "sortOrder": 1,
-    "repoCount": 106,
+    "repoCount": 112,
     "topRepos": [
       {
         "fullName": "firecrawl/firecrawl",
-        "stars": 218520,
-        "starsGained": 19432
+        "stars": 218720,
+        "starsGained": 19426
       },
       {
         "fullName": "ollama/ollama",
-        "stars": 189698,
-        "starsGained": 4229
+        "stars": 189767,
+        "starsGained": 1040
       },
       {
         "fullName": "langflow-ai/langflow",
-        "stars": 157179,
+        "stars": 157187,
         "starsGained": 0
       }
     ]
@@ -30,22 +30,22 @@
     "description": "向量搜索和嵌入存储引擎",
     "icon": "🗄️",
     "sortOrder": 2,
-    "repoCount": 19,
+    "repoCount": 20,
     "topRepos": [
       {
         "fullName": "meilisearch/meilisearch",
-        "stars": 60174,
+        "stars": 60175,
         "starsGained": 0
       },
       {
         "fullName": "milvus-io/milvus",
-        "stars": 46837,
-        "starsGained": 0
+        "stars": 46843,
+        "starsGained": 12
       },
       {
         "fullName": "volcengine/OpenViking",
-        "stars": 43415,
-        "starsGained": 0
+        "stars": 43442,
+        "starsGained": 51
       }
     ]
   },
@@ -55,21 +55,21 @@
     "description": "自主代理框架和多代理编排系统",
     "icon": "🤖",
     "sortOrder": 3,
-    "repoCount": 208,
+    "repoCount": 207,
     "topRepos": [
       {
         "fullName": "NousResearch/hermes-agent",
-        "stars": 269496,
+        "stars": 269713,
         "starsGained": 0
       },
       {
         "fullName": "stablyai/orca",
-        "stars": 168080,
-        "starsGained": 17137
+        "stars": 169744,
+        "starsGained": 17969
       },
       {
         "fullName": "anthropics/claude-code",
-        "stars": 158593,
+        "stars": 158702,
         "starsGained": 0
       }
     ]
@@ -84,17 +84,17 @@
     "topRepos": [
       {
         "fullName": "tensorflow/tensorflow",
-        "stars": 201466,
+        "stars": 201375,
         "starsGained": 0
       },
       {
         "fullName": "scikit-learn/scikit-learn",
-        "stars": 68544,
+        "stars": 68542,
         "starsGained": 0
       },
       {
         "fullName": "ifixai-ai/iFixAi",
-        "stars": 47519,
+        "stars": 47515,
         "starsGained": 0
       }
     ]
@@ -109,18 +109,18 @@
     "topRepos": [
       {
         "fullName": "ggml-org/llama.cpp",
-        "stars": 138404,
-        "starsGained": 5822
+        "stars": 138446,
+        "starsGained": 5979
       },
       {
         "fullName": "vllm-project/vllm",
-        "stars": 98545,
-        "starsGained": 100
+        "stars": 98568,
+        "starsGained": 88
       },
       {
         "fullName": "Niko1221/Strata",
-        "stars": 58315,
-        "starsGained": 1758
+        "stars": 58951,
+        "starsGained": 8593
       }
     ]
   },
@@ -130,22 +130,22 @@
     "description": "AI 原生开发者生产力工具",
     "icon": "🛠️",
     "sortOrder": 6,
-    "repoCount": 255,
+    "repoCount": 257,
     "topRepos": [
       {
         "fullName": "morluto/rea",
-        "stars": 494176,
+        "stars": 494843,
         "starsGained": 0
       },
       {
         "fullName": "openclaw/openclaw",
-        "stars": 395905,
-        "starsGained": 132
+        "stars": 395945,
+        "starsGained": 0
       },
       {
         "fullName": "obra/superpowers",
-        "stars": 335212,
-        "starsGained": 24572
+        "stars": 335541,
+        "starsGained": 24598
       }
     ]
   },
@@ -155,22 +155,22 @@
     "description": "视觉、音频和多模态模型工具",
     "icon": "👁️",
     "sortOrder": 7,
-    "repoCount": 37,
+    "repoCount": 38,
     "topRepos": [
       {
         "fullName": "huggingface/transformers",
-        "stars": 169796,
+        "stars": 169736,
         "starsGained": 0
       },
       {
         "fullName": "Comfy-Org/ComfyUI",
-        "stars": 150600,
+        "stars": 150679,
         "starsGained": 0
       },
       {
         "fullName": "opencv/opencv",
-        "stars": 91930,
-        "starsGained": 0
+        "stars": 91948,
+        "starsGained": 535
       }
     ]
   },
@@ -184,7 +184,7 @@
     "topRepos": [
       {
         "fullName": "asgeirtj/system_prompts_leaks",
-        "stars": 74311,
+        "stars": 74333,
         "starsGained": 0
       }
     ]
@@ -195,21 +195,21 @@
     "description": "AI 驱动的终端用户应用",
     "icon": "💡",
     "sortOrder": 9,
-    "repoCount": 91,
+    "repoCount": 87,
     "topRepos": [
       {
         "fullName": "n8n-io/n8n",
-        "stars": 213604,
+        "stars": 213598,
         "starsGained": 0
       },
       {
         "fullName": "Significant-Gravitas/AutoGPT",
-        "stars": 188385,
+        "stars": 188397,
         "starsGained": 0
       },
       {
         "fullName": "f/prompts.chat",
-        "stars": 179613,
+        "stars": 179707,
         "starsGained": 0
       }
     ]
