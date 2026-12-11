@@ -5,21 +5,21 @@
     "description": "构建 LLM 驱动应用的框架和库，包括 Chain、Agent、RAG 管道",
     "icon": "🔗",
     "sortOrder": 1,
-    "repoCount": 112,
+    "repoCount": 114,
     "topRepos": [
       {
         "fullName": "firecrawl/firecrawl",
-        "stars": 218720,
-        "starsGained": 19426
+        "stars": 219122,
+        "starsGained": 19371
       },
       {
         "fullName": "ollama/ollama",
-        "stars": 189767,
-        "starsGained": 1040
+        "stars": 189886,
+        "starsGained": 1019
       },
       {
         "fullName": "langflow-ai/langflow",
-        "stars": 157187,
+        "stars": 157222,
         "starsGained": 0
       }
     ]
@@ -34,18 +34,18 @@
     "topRepos": [
       {
         "fullName": "meilisearch/meilisearch",
-        "stars": 60175,
+        "stars": 60190,
         "starsGained": 0
       },
       {
         "fullName": "milvus-io/milvus",
-        "stars": 46843,
-        "starsGained": 12
+        "stars": 46852,
+        "starsGained": 0
       },
       {
         "fullName": "volcengine/OpenViking",
-        "stars": 43442,
-        "starsGained": 51
+        "stars": 43512,
+        "starsGained": 0
       }
     ]
   },
@@ -55,22 +55,22 @@
     "description": "自主代理框架和多代理编排系统",
     "icon": "🤖",
     "sortOrder": 3,
-    "repoCount": 207,
+    "repoCount": 209,
     "topRepos": [
       {
         "fullName": "NousResearch/hermes-agent",
-        "stars": 269713,
-        "starsGained": 0
+        "stars": 270359,
+        "starsGained": 384
       },
       {
         "fullName": "stablyai/orca",
-        "stars": 169744,
-        "starsGained": 17969
+        "stars": 173584,
+        "starsGained": 18651
       },
       {
         "fullName": "anthropics/claude-code",
-        "stars": 158702,
-        "starsGained": 0
+        "stars": 158916,
+        "starsGained": 201
       }
     ]
   },
@@ -84,17 +84,17 @@
     "topRepos": [
       {
         "fullName": "tensorflow/tensorflow",
-        "stars": 201375,
+        "stars": 201391,
         "starsGained": 0
       },
       {
         "fullName": "scikit-learn/scikit-learn",
-        "stars": 68542,
+        "stars": 68550,
         "starsGained": 0
       },
       {
         "fullName": "ifixai-ai/iFixAi",
-        "stars": 47515,
+        "stars": 47518,
         "starsGained": 0
       }
     ]
@@ -109,18 +109,18 @@
     "topRepos": [
       {
         "fullName": "ggml-org/llama.cpp",
-        "stars": 138446,
-        "starsGained": 5979
+        "stars": 138680,
+        "starsGained": 6088
       },
       {
         "fullName": "vllm-project/vllm",
-        "stars": 98568,
-        "starsGained": 88
+        "stars": 98629,
+        "starsGained": 0
       },
       {
         "fullName": "Niko1221/Strata",
-        "stars": 58951,
-        "starsGained": 8593
+        "stars": 60003,
+        "starsGained": 9398
       }
     ]
   },
@@ -130,22 +130,22 @@
     "description": "AI 原生开发者生产力工具",
     "icon": "🛠️",
     "sortOrder": 6,
-    "repoCount": 257,
+    "repoCount": 260,
     "topRepos": [
       {
         "fullName": "morluto/rea",
-        "stars": 494843,
+        "stars": 495929,
         "starsGained": 0
       },
       {
         "fullName": "openclaw/openclaw",
-        "stars": 395945,
+        "stars": 395999,
         "starsGained": 0
       },
       {
         "fullName": "obra/superpowers",
-        "stars": 335541,
-        "starsGained": 24598
+        "stars": 336081,
+        "starsGained": 24535
       }
     ]
   },
@@ -159,18 +159,18 @@
     "topRepos": [
       {
         "fullName": "huggingface/transformers",
-        "stars": 169736,
+        "stars": 169780,
         "starsGained": 0
       },
       {
         "fullName": "Comfy-Org/ComfyUI",
-        "stars": 150679,
+        "stars": 150826,
         "starsGained": 0
       },
       {
         "fullName": "opencv/opencv",
-        "stars": 91948,
-        "starsGained": 535
+        "stars": 91978,
+        "starsGained": 546
       }
     ]
   },
@@ -184,7 +184,7 @@
     "topRepos": [
       {
         "fullName": "asgeirtj/system_prompts_leaks",
-        "stars": 74333,
+        "stars": 74413,
         "starsGained": 0
       }
     ]
@@ -199,17 +199,17 @@
     "topRepos": [
       {
         "fullName": "n8n-io/n8n",
-        "stars": 213598,
+        "stars": 213794,
         "starsGained": 0
       },
       {
         "fullName": "Significant-Gravitas/AutoGPT",
-        "stars": 188397,
+        "stars": 188434,
         "starsGained": 0
       },
       {
         "fullName": "f/prompts.chat",
-        "stars": 179707,
+        "stars": 179818,
         "starsGained": 0
       }
     ]
