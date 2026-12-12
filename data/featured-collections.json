@@ -3768,82 +3768,6 @@
     "publishedAt": "2026-12-06T06:22:38.716Z"
   },
   {
-    "id": 216,
-    "title": "2026-12-08 本周上升最快 Top 10",
-    "slug": "weekly-rising-2026-12-08",
-    "description": "2026-12-08 周度最具增长势头的 AI 开源项目精选",
-    "coverEmoji": "🚀",
-    "collectionType": "weekly_digest",
-    "isPublished": true,
-    "isPinned": false,
-    "sortOrder": 0,
-    "repos": [
-      {
-        "repoId": 1153130349,
-        "fullName": "pingdotgg/t3code",
-        "editorialNote": "周星标增长 +42034",
-        "sortOrder": 1
-      },
-      {
-        "repoId": 1385896447,
-        "fullName": "Ebony-Vinyl/dsh-our-free-model",
-        "editorialNote": "周星标增长 +32992",
-        "sortOrder": 2
-      },
-      {
-        "repoId": 162998479,
-        "fullName": "sherlock-project/sherlock",
-        "editorialNote": "周星标增长 +22614",
-        "sortOrder": 3
-      },
-      {
-        "repoId": 1136590548,
-        "fullName": "affaan-m/ECC",
-        "editorialNote": "周星标增长 +20522",
-        "sortOrder": 4
-      },
-      {
-        "repoId": 1097346685,
-        "fullName": "pbakaus/impeccable",
-        "editorialNote": "周星标增长 +18659",
-        "sortOrder": 5
-      },
-      {
-        "repoId": 1222917575,
-        "fullName": "Nutlope/hallmark",
-        "editorialNote": "周星标增长 +18533",
-        "sortOrder": 6
-      },
-      {
-        "repoId": 1061953414,
-        "fullName": "anthropics/skills",
-        "editorialNote": "周星标增长 +17676",
-        "sortOrder": 7
-      },
-      {
-        "repoId": 1183888342,
-        "fullName": "stablyai/orca",
-        "editorialNote": "周星标增长 +15894",
-        "sortOrder": 8
-      },
-      {
-        "repoId": 1162099055,
-        "fullName": "Leonxlnx/taste-skill",
-        "editorialNote": "周星标增长 +15689",
-        "sortOrder": 9
-      },
-      {
-        "repoId": 1383809012,
-        "fullName": "yetone/magpie",
-        "editorialNote": "周星标增长 +15292",
-        "sortOrder": 10
-      }
-    ],
-    "createdAt": "2026-12-08T01:37:12.201Z",
-    "updatedAt": "2026-12-08T01:37:12.201Z",
-    "publishedAt": "2026-12-08T01:37:12.201Z"
-  },
-  {
     "id": 217,
     "title": "2026-12-09 本周上升最快 Top 10",
     "slug": "weekly-rising-2026-12-09",
@@ -4070,5 +3994,81 @@
     "createdAt": "2026-12-11T05:35:09.489Z",
     "updatedAt": "2026-12-11T05:35:09.489Z",
     "publishedAt": "2026-12-11T05:35:09.489Z"
+  },
+  {
+    "id": 220,
+    "title": "2026-12-12 本周上升最快 Top 10",
+    "slug": "weekly-rising-2026-12-12",
+    "description": "2026-12-12 周度最具增长势头的 AI 开源项目精选",
+    "coverEmoji": "🚀",
+    "collectionType": "weekly_digest",
+    "isPublished": true,
+    "isPinned": false,
+    "sortOrder": 0,
+    "repos": [
+      {
+        "repoId": 1153130349,
+        "fullName": "pingdotgg/t3code",
+        "editorialNote": "周星标增长 +40904",
+        "sortOrder": 1
+      },
+      {
+        "repoId": 1410961834,
+        "fullName": "BaaRai/ARTEX",
+        "editorialNote": "周星标增长 +35721",
+        "sortOrder": 2
+      },
+      {
+        "repoId": 1229774092,
+        "fullName": "elementalsouls/Claude-BugHunter",
+        "editorialNote": "周星标增长 +32361",
+        "sortOrder": 3
+      },
+      {
+        "repoId": 1073224795,
+        "fullName": "obra/superpowers",
+        "editorialNote": "周星标增长 +24376",
+        "sortOrder": 4
+      },
+      {
+        "repoId": 1183888342,
+        "fullName": "stablyai/orca",
+        "editorialNote": "周星标增长 +19578",
+        "sortOrder": 5
+      },
+      {
+        "repoId": 787076358,
+        "fullName": "firecrawl/firecrawl",
+        "editorialNote": "周星标增长 +19387",
+        "sortOrder": 6
+      },
+      {
+        "repoId": 1140843380,
+        "fullName": "mvanhorn/last30days-skill",
+        "editorialNote": "周星标增长 +16529",
+        "sortOrder": 7
+      },
+      {
+        "repoId": 1162099055,
+        "fullName": "Leonxlnx/taste-skill",
+        "editorialNote": "周星标增长 +15342",
+        "sortOrder": 8
+      },
+      {
+        "repoId": 1106996539,
+        "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "editorialNote": "周星标增长 +14971",
+        "sortOrder": 9
+      },
+      {
+        "repoId": 1061953414,
+        "fullName": "anthropics/skills",
+        "editorialNote": "周星标增长 +14784",
+        "sortOrder": 10
+      }
+    ],
+    "createdAt": "2026-12-12T05:28:29.155Z",
+    "updatedAt": "2026-12-12T05:28:29.155Z",
+    "publishedAt": "2026-12-12T05:28:29.155Z"
   }
 ]
