@@ -3768,82 +3768,6 @@
     "publishedAt": "2026-12-06T06:22:38.716Z"
   },
   {
-    "id": 221,
-    "title": "2026-12-13 本周上升最快 Top 10",
-    "slug": "weekly-rising-2026-12-13",
-    "description": "2026-12-13 周度最具增长势头的 AI 开源项目精选",
-    "coverEmoji": "🚀",
-    "collectionType": "weekly_digest",
-    "isPublished": true,
-    "isPinned": false,
-    "sortOrder": 0,
-    "repos": [
-      {
-        "repoId": 1153130349,
-        "fullName": "pingdotgg/t3code",
-        "editorialNote": "周星标增长 +40661",
-        "sortOrder": 1
-      },
-      {
-        "repoId": 1229774092,
-        "fullName": "elementalsouls/Claude-BugHunter",
-        "editorialNote": "周星标增长 +32560",
-        "sortOrder": 2
-      },
-      {
-        "repoId": 1073224795,
-        "fullName": "obra/superpowers",
-        "editorialNote": "周星标增长 +24298",
-        "sortOrder": 3
-      },
-      {
-        "repoId": 1183888342,
-        "fullName": "stablyai/orca",
-        "editorialNote": "周星标增长 +19818",
-        "sortOrder": 4
-      },
-      {
-        "repoId": 787076358,
-        "fullName": "firecrawl/firecrawl",
-        "editorialNote": "周星标增长 +19358",
-        "sortOrder": 5
-      },
-      {
-        "repoId": 1140843380,
-        "fullName": "mvanhorn/last30days-skill",
-        "editorialNote": "周星标增长 +16702",
-        "sortOrder": 6
-      },
-      {
-        "repoId": 1162099055,
-        "fullName": "Leonxlnx/taste-skill",
-        "editorialNote": "周星标增长 +15060",
-        "sortOrder": 7
-      },
-      {
-        "repoId": 1106996539,
-        "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
-        "editorialNote": "周星标增长 +14926",
-        "sortOrder": 8
-      },
-      {
-        "repoId": 1176011916,
-        "fullName": "HKUDS/CLI-Anything",
-        "editorialNote": "周星标增长 +14533",
-        "sortOrder": 9
-      },
-      {
-        "repoId": 1061953414,
-        "fullName": "anthropics/skills",
-        "editorialNote": "周星标增长 +14417",
-        "sortOrder": 10
-      }
-    ],
-    "createdAt": "2026-12-13T04:08:46.781Z",
-    "updatedAt": "2026-12-13T04:08:46.781Z",
-    "publishedAt": "2026-12-13T04:08:46.781Z"
-  },
-  {
     "id": 222,
     "title": "2026-12-14 本周上升最快 Top 10",
     "slug": "weekly-rising-2026-12-14",
@@ -4070,5 +3994,81 @@
     "createdAt": "2026-12-16T05:48:59.738Z",
     "updatedAt": "2026-12-16T05:48:59.738Z",
     "publishedAt": "2026-12-16T05:48:59.738Z"
+  },
+  {
+    "id": 225,
+    "title": "2026-12-17 本周上升最快 Top 10",
+    "slug": "weekly-rising-2026-12-17",
+    "description": "2026-12-17 周度最具增长势头的 AI 开源项目精选",
+    "coverEmoji": "🚀",
+    "collectionType": "weekly_digest",
+    "isPublished": true,
+    "isPinned": false,
+    "sortOrder": 0,
+    "repos": [
+      {
+        "repoId": 1153130349,
+        "fullName": "pingdotgg/t3code",
+        "editorialNote": "周星标增长 +41063",
+        "sortOrder": 1
+      },
+      {
+        "repoId": 1410961834,
+        "fullName": "BaaRai/ARTEX",
+        "editorialNote": "周星标增长 +39545",
+        "sortOrder": 2
+      },
+      {
+        "repoId": 1229774092,
+        "fullName": "elementalsouls/Claude-BugHunter",
+        "editorialNote": "周星标增长 +32234",
+        "sortOrder": 3
+      },
+      {
+        "repoId": 1073224795,
+        "fullName": "obra/superpowers",
+        "editorialNote": "周星标增长 +24808",
+        "sortOrder": 4
+      },
+      {
+        "repoId": 1136590548,
+        "fullName": "affaan-m/ECC",
+        "editorialNote": "周星标增长 +20769",
+        "sortOrder": 5
+      },
+      {
+        "repoId": 1183888342,
+        "fullName": "stablyai/orca",
+        "editorialNote": "周星标增长 +19863",
+        "sortOrder": 6
+      },
+      {
+        "repoId": 787076358,
+        "fullName": "firecrawl/firecrawl",
+        "editorialNote": "周星标增长 +19601",
+        "sortOrder": 7
+      },
+      {
+        "repoId": 1140843380,
+        "fullName": "mvanhorn/last30days-skill",
+        "editorialNote": "周星标增长 +17534",
+        "sortOrder": 8
+      },
+      {
+        "repoId": 1176011916,
+        "fullName": "HKUDS/CLI-Anything",
+        "editorialNote": "周星标增长 +15566",
+        "sortOrder": 9
+      },
+      {
+        "repoId": 1106996539,
+        "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "editorialNote": "周星标增长 +14748",
+        "sortOrder": 10
+      }
+    ],
+    "createdAt": "2026-12-17T05:05:50.457Z",
+    "updatedAt": "2026-12-17T05:05:50.457Z",
+    "publishedAt": "2026-12-17T05:05:50.457Z"
   }
 ]
