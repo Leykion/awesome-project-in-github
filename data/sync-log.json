@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-17T17:54:15.494Z",
+  "lastRun": "2026-12-18T04:27:31.739Z",
   "entries": [
     {
       "jobType": "discover",
@@ -8,75 +8,75 @@
       "reposFailed": 0,
       "rateLimitRemaining": null,
       "errorMessage": null,
-      "durationMs": 39250,
-      "startedAt": "2026-12-17T17:44:38.609Z",
-      "completedAt": "2026-12-17T17:45:17.859Z"
+      "durationMs": 36472,
+      "startedAt": "2026-12-18T04:18:37.290Z",
+      "completedAt": "2026-12-18T04:19:13.762Z"
     },
     {
       "jobType": "enrich",
-      "status": "completed",
-      "reposProcessed": 2901,
-      "reposFailed": 0,
-      "rateLimitRemaining": null,
-      "errorMessage": null,
-      "durationMs": 516167,
-      "startedAt": "2026-12-17T17:45:17.859Z",
-      "completedAt": "2026-12-17T17:53:54.026Z"
-    },
-    {
-      "jobType": "score",
-      "status": "partial",
-      "reposProcessed": 2880,
-      "reposFailed": 21,
-      "rateLimitRemaining": null,
-      "errorMessage": null,
-      "durationMs": 105,
-      "startedAt": "2026-12-17T17:53:54.026Z",
-      "completedAt": "2026-12-17T17:53:54.131Z"
-    },
-    {
-      "jobType": "analyze",
-      "status": "completed",
-      "reposProcessed": 267,
-      "reposFailed": 0,
-      "rateLimitRemaining": null,
-      "errorMessage": null,
-      "durationMs": 21188,
-      "startedAt": "2026-12-17T17:53:54.131Z",
-      "completedAt": "2026-12-17T17:54:15.319Z"
-    },
-    {
-      "jobType": "collection",
-      "status": "completed",
-      "reposProcessed": 0,
-      "reposFailed": 0,
-      "rateLimitRemaining": null,
-      "errorMessage": null,
-      "durationMs": 25,
-      "startedAt": "2026-12-17T17:54:15.320Z",
-      "completedAt": "2026-12-17T17:54:15.345Z"
-    },
-    {
-      "jobType": "cleanup",
-      "status": "completed",
-      "reposProcessed": 5,
-      "reposFailed": 0,
-      "rateLimitRemaining": null,
-      "errorMessage": null,
-      "durationMs": 84,
-      "startedAt": "2026-12-17T17:54:15.345Z",
-      "completedAt": "2026-12-17T17:54:15.429Z"
-    },
-    {
-      "jobType": "discover",
       "status": "completed",
       "reposProcessed": 2896,
       "reposFailed": 0,
       "rateLimitRemaining": null,
       "errorMessage": null,
-      "durationMs": 65,
-      "startedAt": "2026-12-17T17:54:15.429Z",
-      "completedAt": "2026-12-17T17:54:15.494Z"
+      "durationMs": 475064,
+      "startedAt": "2026-12-18T04:19:13.762Z",
+      "completedAt": "2026-12-18T04:27:08.826Z"
+    },
+    {
+      "jobType": "score",
+      "status": "partial",
+      "reposProcessed": 2875,
+      "reposFailed": 21,
+      "rateLimitRemaining": null,
+      "errorMessage": null,
+      "durationMs": 124,
+      "startedAt": "2026-12-18T04:27:08.826Z",
+      "completedAt": "2026-12-18T04:27:08.950Z"
+    },
+    {
+      "jobType": "analyze",
+      "status": "completed",
+      "reposProcessed": 269,
+      "reposFailed": 0,
+      "rateLimitRemaining": null,
+      "errorMessage": null,
+      "durationMs": 22544,
+      "startedAt": "2026-12-18T04:27:08.950Z",
+      "completedAt": "2026-12-18T04:27:31.494Z"
+    },
+    {
+      "jobType": "collection",
+      "status": "completed",
+      "reposProcessed": 1,
+      "reposFailed": 0,
+      "rateLimitRemaining": null,
+      "errorMessage": null,
+      "durationMs": 48,
+      "startedAt": "2026-12-18T04:27:31.494Z",
+      "completedAt": "2026-12-18T04:27:31.542Z"
+    },
+    {
+      "jobType": "cleanup",
+      "status": "completed",
+      "reposProcessed": 11,
+      "reposFailed": 0,
+      "rateLimitRemaining": null,
+      "errorMessage": null,
+      "durationMs": 120,
+      "startedAt": "2026-12-18T04:27:31.542Z",
+      "completedAt": "2026-12-18T04:27:31.662Z"
+    },
+    {
+      "jobType": "discover",
+      "status": "completed",
+      "reposProcessed": 2885,
+      "reposFailed": 0,
+      "rateLimitRemaining": null,
+      "errorMessage": null,
+      "durationMs": 76,
+      "startedAt": "2026-12-18T04:27:31.662Z",
+      "completedAt": "2026-12-18T04:27:31.738Z"
     }
   ]
 }
