@@ -1,6 +1,6 @@
 {
-  "totalReposTracked": 2919,
-  "totalCurations": 1612,
+  "totalReposTracked": 2917,
+  "totalCurations": 1611,
   "categoryCounts": {
     "ai-applications": 79,
     "ai-agents": 214,
@@ -14,15 +14,15 @@
   },
   "languageCounts": {
     "Haskell": 1,
-    "Python": 461,
-    "Swift": 128,
-    "TypeScript": 503,
+    "Python": 460,
+    "Swift": 129,
+    "TypeScript": 502,
     "C": 11,
     "Clojure": 1,
     "Rust": 384,
-    "Java": 226,
+    "Java": 225,
     "Go": 410,
-    "JavaScript": 232,
+    "JavaScript": 233,
     "HTML": 4,
     "C++": 360,
     "Kotlin": 153,
@@ -42,10 +42,9 @@
     "Zig": 3,
     "Dart": 1,
     "Lean": 1,
-    "CSS": 2,
-    "Assembly": 1
+    "CSS": 2
   },
-  "lastSyncAt": "2026-12-20T17:06:35.096Z",
-  "lastCurationAt": "2026-12-20T17:06:35.096Z",
+  "lastSyncAt": "2026-12-21T04:33:44.864Z",
+  "lastCurationAt": "2026-12-21T04:33:44.864Z",
   "syncHealth": "healthy"
 }

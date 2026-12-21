@@ -9,17 +9,17 @@
     "topRepos": [
       {
         "fullName": "firecrawl/firecrawl",
-        "stars": 222259,
-        "starsGained": 18992
+        "stars": 222411,
+        "starsGained": 18164
       },
       {
         "fullName": "DietrichGebert/ponytail",
-        "stars": 217055,
-        "starsGained": 6668
+        "stars": 217298,
+        "starsGained": 5590
       },
       {
         "fullName": "microsoft/markitdown",
-        "stars": 203083,
+        "stars": 203177,
         "starsGained": 0
       }
     ]
@@ -34,17 +34,17 @@
     "topRepos": [
       {
         "fullName": "meilisearch/meilisearch",
-        "stars": 60269,
+        "stars": 60272,
         "starsGained": 0
       },
       {
         "fullName": "milvus-io/milvus",
-        "stars": 46916,
-        "starsGained": 8
+        "stars": 46922,
+        "starsGained": 7
       },
       {
         "fullName": "volcengine/OpenViking",
-        "stars": 43888,
+        "stars": 43902,
         "starsGained": 0
       }
     ]
@@ -59,17 +59,17 @@
     "topRepos": [
       {
         "fullName": "NousResearch/hermes-agent",
-        "stars": 274788,
-        "starsGained": 3944
+        "stars": 274939,
+        "starsGained": 3706
       },
       {
         "fullName": "stablyai/orca",
-        "stars": 198437,
-        "starsGained": 19157
+        "stars": 199657,
+        "starsGained": 19558
       },
       {
         "fullName": "anthropics/claude-code",
-        "stars": 159858,
+        "stars": 159920,
         "starsGained": 0
       }
     ]
@@ -84,17 +84,17 @@
     "topRepos": [
       {
         "fullName": "tensorflow/tensorflow",
-        "stars": 200277,
+        "stars": 200279,
         "starsGained": 0
       },
       {
         "fullName": "scikit-learn/scikit-learn",
-        "stars": 68629,
+        "stars": 68631,
         "starsGained": 0
       },
       {
         "fullName": "ifixai-ai/iFixAi",
-        "stars": 47456,
+        "stars": 47457,
         "starsGained": 0
       }
     ]
@@ -109,18 +109,18 @@
     "topRepos": [
       {
         "fullName": "ggml-org/llama.cpp",
-        "stars": 139973,
-        "starsGained": 5216
+        "stars": 140022,
+        "starsGained": 5164
       },
       {
         "fullName": "vllm-project/vllm",
-        "stars": 99194,
+        "stars": 99224,
         "starsGained": 0
       },
       {
         "fullName": "Niko1221/Strata",
-        "stars": 66741,
-        "starsGained": 5100
+        "stars": 66960,
+        "starsGained": 4537
       }
     ]
   },
@@ -134,18 +134,18 @@
     "topRepos": [
       {
         "fullName": "morluto/rea",
-        "stars": 505440,
+        "stars": 505811,
         "starsGained": 0
       },
       {
         "fullName": "openclaw/openclaw",
-        "stars": 396526,
+        "stars": 396534,
         "starsGained": 0
       },
       {
         "fullName": "obra/superpowers",
-        "stars": 341211,
-        "starsGained": 21910
+        "stars": 341394,
+        "starsGained": 21489
       }
     ]
   },
@@ -159,17 +159,17 @@
     "topRepos": [
       {
         "fullName": "huggingface/transformers",
-        "stars": 170052,
+        "stars": 170064,
         "starsGained": 0
       },
       {
         "fullName": "Comfy-Org/ComfyUI",
-        "stars": 152184,
+        "stars": 152239,
         "starsGained": 0
       },
       {
         "fullName": "opencv/opencv",
-        "stars": 92113,
+        "stars": 92121,
         "starsGained": 0
       }
     ]
@@ -184,12 +184,12 @@
     "topRepos": [
       {
         "fullName": "NVIDIA/SkillEvaluator",
-        "stars": 5063,
+        "stars": 5070,
         "starsGained": 0
       },
       {
         "fullName": "pacocartones/free-llm-api-hub",
-        "stars": 208,
+        "stars": 209,
         "starsGained": 0
       }
     ]
@@ -204,17 +204,17 @@
     "topRepos": [
       {
         "fullName": "Significant-Gravitas/AutoGPT",
-        "stars": 188647,
+        "stars": 188652,
         "starsGained": 0
       },
       {
         "fullName": "f/prompts.chat",
-        "stars": 180424,
+        "stars": 180447,
         "starsGained": 0
       },
       {
         "fullName": "open-webui/open-webui",
-        "stars": 161586,
+        "stars": 161613,
         "starsGained": 0
       }
     ]
