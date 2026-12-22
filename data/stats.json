@@ -1,9 +1,9 @@
 {
-  "totalReposTracked": 2936,
+  "totalReposTracked": 2935,
   "totalCurations": 1623,
   "categoryCounts": {
     "ai-applications": 80,
-    "ai-agents": 212,
+    "ai-agents": 211,
     "ai-dev-tools": 273,
     "llm-frameworks": 128,
     "mlops-evaluation": 14,
@@ -25,7 +25,7 @@
     "JavaScript": 232,
     "HTML": 4,
     "C++": 361,
-    "Kotlin": 158,
+    "Kotlin": 157,
     "Elixir": 1,
     "Jupyter Notebook": 5,
     "Svelte": 1,
@@ -45,7 +45,7 @@
     "CSS": 2,
     "Assembly": 1
   },
-  "lastSyncAt": "2026-12-21T21:02:55.257Z",
-  "lastCurationAt": "2026-12-21T21:02:55.257Z",
+  "lastSyncAt": "2026-12-22T05:59:31.491Z",
+  "lastCurationAt": "2026-12-22T05:59:31.491Z",
   "syncHealth": "healthy"
 }
