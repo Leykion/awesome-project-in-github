@@ -1,82 +1,82 @@
 {
-  "lastRun": "2026-12-22T19:02:45.614Z",
+  "lastRun": "2026-12-23T05:13:01.816Z",
   "entries": [
     {
       "jobType": "discover",
       "status": "completed",
-      "reposProcessed": 366,
+      "reposProcessed": 367,
       "reposFailed": 0,
       "rateLimitRemaining": null,
       "errorMessage": null,
-      "durationMs": 40519,
-      "startedAt": "2026-12-22T18:52:47.542Z",
-      "completedAt": "2026-12-22T18:53:28.061Z"
+      "durationMs": 35903,
+      "startedAt": "2026-12-23T05:03:59.839Z",
+      "completedAt": "2026-12-23T05:04:35.742Z"
     },
     {
       "jobType": "enrich",
-      "status": "completed",
-      "reposProcessed": 2958,
-      "reposFailed": 0,
-      "rateLimitRemaining": null,
-      "errorMessage": null,
-      "durationMs": 534814,
-      "startedAt": "2026-12-22T18:53:28.061Z",
-      "completedAt": "2026-12-22T19:02:22.875Z"
-    },
-    {
-      "jobType": "score",
-      "status": "partial",
-      "reposProcessed": 2929,
-      "reposFailed": 29,
-      "rateLimitRemaining": null,
-      "errorMessage": null,
-      "durationMs": 98,
-      "startedAt": "2026-12-22T19:02:22.875Z",
-      "completedAt": "2026-12-22T19:02:22.973Z"
-    },
-    {
-      "jobType": "analyze",
-      "status": "completed",
-      "reposProcessed": 293,
-      "reposFailed": 0,
-      "rateLimitRemaining": null,
-      "errorMessage": null,
-      "durationMs": 22452,
-      "startedAt": "2026-12-22T19:02:22.973Z",
-      "completedAt": "2026-12-22T19:02:45.425Z"
-    },
-    {
-      "jobType": "collection",
-      "status": "completed",
-      "reposProcessed": 0,
-      "reposFailed": 0,
-      "rateLimitRemaining": null,
-      "errorMessage": null,
-      "durationMs": 32,
-      "startedAt": "2026-12-22T19:02:45.425Z",
-      "completedAt": "2026-12-22T19:02:45.457Z"
-    },
-    {
-      "jobType": "cleanup",
-      "status": "completed",
-      "reposProcessed": 2,
-      "reposFailed": 0,
-      "rateLimitRemaining": null,
-      "errorMessage": null,
-      "durationMs": 94,
-      "startedAt": "2026-12-22T19:02:45.457Z",
-      "completedAt": "2026-12-22T19:02:45.551Z"
-    },
-    {
-      "jobType": "discover",
       "status": "completed",
       "reposProcessed": 2956,
       "reposFailed": 0,
       "rateLimitRemaining": null,
       "errorMessage": null,
-      "durationMs": 63,
-      "startedAt": "2026-12-22T19:02:45.551Z",
-      "completedAt": "2026-12-22T19:02:45.614Z"
+      "durationMs": 481981,
+      "startedAt": "2026-12-23T05:04:35.742Z",
+      "completedAt": "2026-12-23T05:12:37.723Z"
+    },
+    {
+      "jobType": "score",
+      "status": "partial",
+      "reposProcessed": 2928,
+      "reposFailed": 28,
+      "rateLimitRemaining": null,
+      "errorMessage": null,
+      "durationMs": 170,
+      "startedAt": "2026-12-23T05:12:37.723Z",
+      "completedAt": "2026-12-23T05:12:37.893Z"
+    },
+    {
+      "jobType": "analyze",
+      "status": "completed",
+      "reposProcessed": 290,
+      "reposFailed": 0,
+      "rateLimitRemaining": null,
+      "errorMessage": null,
+      "durationMs": 23602,
+      "startedAt": "2026-12-23T05:12:37.893Z",
+      "completedAt": "2026-12-23T05:13:01.495Z"
+    },
+    {
+      "jobType": "collection",
+      "status": "completed",
+      "reposProcessed": 1,
+      "reposFailed": 0,
+      "rateLimitRemaining": null,
+      "errorMessage": null,
+      "durationMs": 64,
+      "startedAt": "2026-12-23T05:13:01.495Z",
+      "completedAt": "2026-12-23T05:13:01.559Z"
+    },
+    {
+      "jobType": "cleanup",
+      "status": "completed",
+      "reposProcessed": 1,
+      "reposFailed": 0,
+      "rateLimitRemaining": null,
+      "errorMessage": null,
+      "durationMs": 146,
+      "startedAt": "2026-12-23T05:13:01.559Z",
+      "completedAt": "2026-12-23T05:13:01.705Z"
+    },
+    {
+      "jobType": "discover",
+      "status": "completed",
+      "reposProcessed": 2955,
+      "reposFailed": 0,
+      "rateLimitRemaining": null,
+      "errorMessage": null,
+      "durationMs": 111,
+      "startedAt": "2026-12-23T05:13:01.705Z",
+      "completedAt": "2026-12-23T05:13:01.816Z"
     }
   ]
 }
