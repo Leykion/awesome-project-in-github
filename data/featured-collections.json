@@ -3768,82 +3768,6 @@
     "publishedAt": "2026-12-06T06:22:38.716Z"
   },
   {
-    "id": 229,
-    "title": "2026-12-21 本周上升最快 Top 10",
-    "slug": "weekly-rising-2026-12-21",
-    "description": "2026-12-21 周度最具增长势头的 AI 开源项目精选",
-    "coverEmoji": "🚀",
-    "collectionType": "weekly_digest",
-    "isPublished": true,
-    "isPinned": false,
-    "sortOrder": 0,
-    "repos": [
-      {
-        "repoId": 1153130349,
-        "fullName": "pingdotgg/t3code",
-        "editorialNote": "周星标增长 +40056",
-        "sortOrder": 1
-      },
-      {
-        "repoId": 1410961834,
-        "fullName": "BaaRai/ARTEX",
-        "editorialNote": "周星标增长 +34850",
-        "sortOrder": 2
-      },
-      {
-        "repoId": 1229774092,
-        "fullName": "elementalsouls/Claude-BugHunter",
-        "editorialNote": "周星标增长 +26947",
-        "sortOrder": 3
-      },
-      {
-        "repoId": 1073224795,
-        "fullName": "obra/superpowers",
-        "editorialNote": "周星标增长 +21489",
-        "sortOrder": 4
-      },
-      {
-        "repoId": 1183888342,
-        "fullName": "stablyai/orca",
-        "editorialNote": "周星标增长 +19558",
-        "sortOrder": 5
-      },
-      {
-        "repoId": 787076358,
-        "fullName": "firecrawl/firecrawl",
-        "editorialNote": "周星标增长 +18164",
-        "sortOrder": 6
-      },
-      {
-        "repoId": 1140843380,
-        "fullName": "mvanhorn/last30days-skill",
-        "editorialNote": "周星标增长 +15273",
-        "sortOrder": 7
-      },
-      {
-        "repoId": 1197515131,
-        "fullName": "VoltAgent/awesome-design-md",
-        "editorialNote": "周星标增长 +15222",
-        "sortOrder": 8
-      },
-      {
-        "repoId": 1106996539,
-        "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
-        "editorialNote": "周星标增长 +14474",
-        "sortOrder": 9
-      },
-      {
-        "repoId": 1176011916,
-        "fullName": "HKUDS/CLI-Anything",
-        "editorialNote": "周星标增长 +14224",
-        "sortOrder": 10
-      }
-    ],
-    "createdAt": "2026-12-21T04:33:44.612Z",
-    "updatedAt": "2026-12-21T04:33:44.612Z",
-    "publishedAt": "2026-12-21T04:33:44.612Z"
-  },
-  {
     "id": 230,
     "title": "2026-12-22 本周上升最快 Top 10",
     "slug": "weekly-rising-2026-12-22",
@@ -4070,5 +3994,81 @@
     "createdAt": "2026-12-24T05:21:11.128Z",
     "updatedAt": "2026-12-24T05:21:11.128Z",
     "publishedAt": "2026-12-24T05:21:11.128Z"
+  },
+  {
+    "id": 233,
+    "title": "2026-12-25 本周上升最快 Top 10",
+    "slug": "weekly-rising-2026-12-25",
+    "description": "2026-12-25 周度最具增长势头的 AI 开源项目精选",
+    "coverEmoji": "🚀",
+    "collectionType": "weekly_digest",
+    "isPublished": true,
+    "isPinned": false,
+    "sortOrder": 0,
+    "repos": [
+      {
+        "repoId": 1410961834,
+        "fullName": "BaaRai/ARTEX",
+        "editorialNote": "周星标增长 +33170",
+        "sortOrder": 1
+      },
+      {
+        "repoId": 1177402105,
+        "fullName": "heygen-com/hyperframes",
+        "editorialNote": "周星标增长 +24411",
+        "sortOrder": 2
+      },
+      {
+        "repoId": 1266797999,
+        "fullName": "DietrichGebert/ponytail",
+        "editorialNote": "周星标增长 +22122",
+        "sortOrder": 3
+      },
+      {
+        "repoId": 1385946301,
+        "fullName": "Niko1221/Strata",
+        "editorialNote": "周星标增长 +21451",
+        "sortOrder": 4
+      },
+      {
+        "repoId": 1229774092,
+        "fullName": "elementalsouls/Claude-BugHunter",
+        "editorialNote": "周星标增长 +20419",
+        "sortOrder": 5
+      },
+      {
+        "repoId": 1197515131,
+        "fullName": "VoltAgent/awesome-design-md",
+        "editorialNote": "周星标增长 +17222",
+        "sortOrder": 6
+      },
+      {
+        "repoId": 787076358,
+        "fullName": "firecrawl/firecrawl",
+        "editorialNote": "周星标增长 +15724",
+        "sortOrder": 7
+      },
+      {
+        "repoId": 1211139949,
+        "fullName": "tt-a1i/archify",
+        "editorialNote": "周星标增长 +14863",
+        "sortOrder": 8
+      },
+      {
+        "repoId": 1140843380,
+        "fullName": "mvanhorn/last30days-skill",
+        "editorialNote": "周星标增长 +13821",
+        "sortOrder": 9
+      },
+      {
+        "repoId": 1389011744,
+        "fullName": "lemomo-ai/lemo-opuscar",
+        "editorialNote": "周星标增长 +12470",
+        "sortOrder": 10
+      }
+    ],
+    "createdAt": "2026-12-25T05:06:12.484Z",
+    "updatedAt": "2026-12-25T05:06:12.484Z",
+    "publishedAt": "2026-12-25T05:06:12.484Z"
   }
 ]
