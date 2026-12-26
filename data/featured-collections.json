@@ -3768,82 +3768,6 @@
     "publishedAt": "2026-12-06T06:22:38.716Z"
   },
   {
-    "id": 230,
-    "title": "2026-12-22 本周上升最快 Top 10",
-    "slug": "weekly-rising-2026-12-22",
-    "description": "2026-12-22 周度最具增长势头的 AI 开源项目精选",
-    "coverEmoji": "🚀",
-    "collectionType": "weekly_digest",
-    "isPublished": true,
-    "isPinned": false,
-    "sortOrder": 0,
-    "repos": [
-      {
-        "repoId": 1183888342,
-        "fullName": "stablyai/orca",
-        "editorialNote": "周星标增长 +70792",
-        "sortOrder": 1
-      },
-      {
-        "repoId": 1153130349,
-        "fullName": "pingdotgg/t3code",
-        "editorialNote": "周星标增长 +39454",
-        "sortOrder": 2
-      },
-      {
-        "repoId": 1410961834,
-        "fullName": "BaaRai/ARTEX",
-        "editorialNote": "周星标增长 +34294",
-        "sortOrder": 3
-      },
-      {
-        "repoId": 1229774092,
-        "fullName": "elementalsouls/Claude-BugHunter",
-        "editorialNote": "周星标增长 +25257",
-        "sortOrder": 4
-      },
-      {
-        "repoId": 1073224795,
-        "fullName": "obra/superpowers",
-        "editorialNote": "周星标增长 +21084",
-        "sortOrder": 5
-      },
-      {
-        "repoId": 787076358,
-        "fullName": "firecrawl/firecrawl",
-        "editorialNote": "周星标增长 +17562",
-        "sortOrder": 6
-      },
-      {
-        "repoId": 1197515131,
-        "fullName": "VoltAgent/awesome-design-md",
-        "editorialNote": "周星标增长 +15657",
-        "sortOrder": 7
-      },
-      {
-        "repoId": 1140843380,
-        "fullName": "mvanhorn/last30days-skill",
-        "editorialNote": "周星标增长 +15040",
-        "sortOrder": 8
-      },
-      {
-        "repoId": 1106996539,
-        "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
-        "editorialNote": "周星标增长 +14549",
-        "sortOrder": 9
-      },
-      {
-        "repoId": 1176011916,
-        "fullName": "HKUDS/CLI-Anything",
-        "editorialNote": "周星标增长 +13616",
-        "sortOrder": 10
-      }
-    ],
-    "createdAt": "2026-12-22T05:59:31.317Z",
-    "updatedAt": "2026-12-22T05:59:31.317Z",
-    "publishedAt": "2026-12-22T05:59:31.317Z"
-  },
-  {
     "id": 231,
     "title": "2026-12-23 本周上升最快 Top 10",
     "slug": "weekly-rising-2026-12-23",
@@ -4070,5 +3994,81 @@
     "createdAt": "2026-12-25T05:06:12.484Z",
     "updatedAt": "2026-12-25T05:06:12.484Z",
     "publishedAt": "2026-12-25T05:06:12.484Z"
+  },
+  {
+    "id": 234,
+    "title": "2026-12-26 本周上升最快 Top 10",
+    "slug": "weekly-rising-2026-12-26",
+    "description": "2026-12-26 周度最具增长势头的 AI 开源项目精选",
+    "coverEmoji": "🚀",
+    "collectionType": "weekly_digest",
+    "isPublished": true,
+    "isPinned": false,
+    "sortOrder": 0,
+    "repos": [
+      {
+        "repoId": 1183888342,
+        "fullName": "stablyai/orca",
+        "editorialNote": "周星标增长 +76589",
+        "sortOrder": 1
+      },
+      {
+        "repoId": 1410961834,
+        "fullName": "BaaRai/ARTEX",
+        "editorialNote": "周星标增长 +32473",
+        "sortOrder": 2
+      },
+      {
+        "repoId": 1177402105,
+        "fullName": "heygen-com/hyperframes",
+        "editorialNote": "周星标增长 +24271",
+        "sortOrder": 3
+      },
+      {
+        "repoId": 1266797999,
+        "fullName": "DietrichGebert/ponytail",
+        "editorialNote": "周星标增长 +21885",
+        "sortOrder": 4
+      },
+      {
+        "repoId": 1385946301,
+        "fullName": "Niko1221/Strata",
+        "editorialNote": "周星标增长 +21518",
+        "sortOrder": 5
+      },
+      {
+        "repoId": 1229774092,
+        "fullName": "elementalsouls/Claude-BugHunter",
+        "editorialNote": "周星标增长 +18972",
+        "sortOrder": 6
+      },
+      {
+        "repoId": 1197515131,
+        "fullName": "VoltAgent/awesome-design-md",
+        "editorialNote": "周星标增长 +17655",
+        "sortOrder": 7
+      },
+      {
+        "repoId": 1267145484,
+        "fullName": "magnitudedev/magnitude",
+        "editorialNote": "周星标增长 +16931",
+        "sortOrder": 8
+      },
+      {
+        "repoId": 787076358,
+        "fullName": "firecrawl/firecrawl",
+        "editorialNote": "周星标增长 +15087",
+        "sortOrder": 9
+      },
+      {
+        "repoId": 1211139949,
+        "fullName": "tt-a1i/archify",
+        "editorialNote": "周星标增长 +14634",
+        "sortOrder": 10
+      }
+    ],
+    "createdAt": "2026-12-26T05:04:23.483Z",
+    "updatedAt": "2026-12-26T05:04:23.483Z",
+    "publishedAt": "2026-12-26T05:04:23.483Z"
   }
 ]

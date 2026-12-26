@@ -1,6 +1,6 @@
 {
   "totalReposTracked": 3019,
-  "totalCurations": 1658,
+  "totalCurations": 1659,
   "categoryCounts": {
     "ai-applications": 75,
     "ai-agents": 212,
@@ -45,7 +45,7 @@
     "CSS": 2,
     "Assembly": 1
   },
-  "lastSyncAt": "2026-12-25T18:36:16.598Z",
-  "lastCurationAt": "2026-12-25T18:36:16.598Z",
+  "lastSyncAt": "2026-12-26T05:04:23.704Z",
+  "lastCurationAt": "2026-12-26T05:04:23.704Z",
   "syncHealth": "healthy"
 }
