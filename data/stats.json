@@ -16,12 +16,12 @@
     "Haskell": 1,
     "Python": 487,
     "Swift": 134,
-    "TypeScript": 529,
+    "TypeScript": 530,
     "C": 12,
     "Clojure": 1,
     "JavaScript": 250,
     "Rust": 411,
-    "Java": 240,
+    "Java": 239,
     "Go": 424,
     "HTML": 5,
     "C++": 372,
@@ -45,7 +45,7 @@
     "CSS": 2,
     "Assembly": 1
   },
-  "lastSyncAt": "2026-12-29T19:51:48.063Z",
-  "lastCurationAt": "2026-12-29T19:51:48.063Z",
+  "lastSyncAt": "2026-12-30T05:29:33.617Z",
+  "lastCurationAt": "2026-12-30T05:29:33.617Z",
   "syncHealth": "healthy"
 }

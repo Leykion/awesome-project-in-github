@@ -3768,82 +3768,6 @@
     "publishedAt": "2026-12-06T06:22:38.716Z"
   },
   {
-    "id": 234,
-    "title": "2026-12-26 本周上升最快 Top 10",
-    "slug": "weekly-rising-2026-12-26",
-    "description": "2026-12-26 周度最具增长势头的 AI 开源项目精选",
-    "coverEmoji": "🚀",
-    "collectionType": "weekly_digest",
-    "isPublished": true,
-    "isPinned": false,
-    "sortOrder": 0,
-    "repos": [
-      {
-        "repoId": 1183888342,
-        "fullName": "stablyai/orca",
-        "editorialNote": "周星标增长 +76589",
-        "sortOrder": 1
-      },
-      {
-        "repoId": 1410961834,
-        "fullName": "BaaRai/ARTEX",
-        "editorialNote": "周星标增长 +32473",
-        "sortOrder": 2
-      },
-      {
-        "repoId": 1177402105,
-        "fullName": "heygen-com/hyperframes",
-        "editorialNote": "周星标增长 +24271",
-        "sortOrder": 3
-      },
-      {
-        "repoId": 1266797999,
-        "fullName": "DietrichGebert/ponytail",
-        "editorialNote": "周星标增长 +21885",
-        "sortOrder": 4
-      },
-      {
-        "repoId": 1385946301,
-        "fullName": "Niko1221/Strata",
-        "editorialNote": "周星标增长 +21518",
-        "sortOrder": 5
-      },
-      {
-        "repoId": 1229774092,
-        "fullName": "elementalsouls/Claude-BugHunter",
-        "editorialNote": "周星标增长 +18972",
-        "sortOrder": 6
-      },
-      {
-        "repoId": 1197515131,
-        "fullName": "VoltAgent/awesome-design-md",
-        "editorialNote": "周星标增长 +17655",
-        "sortOrder": 7
-      },
-      {
-        "repoId": 1267145484,
-        "fullName": "magnitudedev/magnitude",
-        "editorialNote": "周星标增长 +16931",
-        "sortOrder": 8
-      },
-      {
-        "repoId": 787076358,
-        "fullName": "firecrawl/firecrawl",
-        "editorialNote": "周星标增长 +15087",
-        "sortOrder": 9
-      },
-      {
-        "repoId": 1211139949,
-        "fullName": "tt-a1i/archify",
-        "editorialNote": "周星标增长 +14634",
-        "sortOrder": 10
-      }
-    ],
-    "createdAt": "2026-12-26T05:04:23.483Z",
-    "updatedAt": "2026-12-26T05:04:23.483Z",
-    "publishedAt": "2026-12-26T05:04:23.483Z"
-  },
-  {
     "id": 235,
     "title": "2026-12-27 本周上升最快 Top 10",
     "slug": "weekly-rising-2026-12-27",
@@ -4070,5 +3994,81 @@
     "createdAt": "2026-12-29T06:23:25.844Z",
     "updatedAt": "2026-12-29T06:23:25.844Z",
     "publishedAt": "2026-12-29T06:23:25.844Z"
+  },
+  {
+    "id": 238,
+    "title": "2026-12-30 本周上升最快 Top 10",
+    "slug": "weekly-rising-2026-12-30",
+    "description": "2026-12-30 周度最具增长势头的 AI 开源项目精选",
+    "coverEmoji": "🚀",
+    "collectionType": "weekly_digest",
+    "isPublished": true,
+    "isPinned": false,
+    "sortOrder": 0,
+    "repos": [
+      {
+        "repoId": 1183888342,
+        "fullName": "stablyai/orca",
+        "editorialNote": "周星标增长 +78849",
+        "sortOrder": 1
+      },
+      {
+        "repoId": 1432967563,
+        "fullName": "ccch1mneyyy/dsh-Go",
+        "editorialNote": "周星标增长 +52290",
+        "sortOrder": 2
+      },
+      {
+        "repoId": 1410961834,
+        "fullName": "BaaRai/ARTEX",
+        "editorialNote": "周星标增长 +32580",
+        "sortOrder": 3
+      },
+      {
+        "repoId": 1266797999,
+        "fullName": "DietrichGebert/ponytail",
+        "editorialNote": "周星标增长 +21281",
+        "sortOrder": 4
+      },
+      {
+        "repoId": 1197515131,
+        "fullName": "VoltAgent/awesome-design-md",
+        "editorialNote": "周星标增长 +19330",
+        "sortOrder": 5
+      },
+      {
+        "repoId": 1267145484,
+        "fullName": "magnitudedev/magnitude",
+        "editorialNote": "周星标增长 +16987",
+        "sortOrder": 6
+      },
+      {
+        "repoId": 1211139949,
+        "fullName": "tt-a1i/archify",
+        "editorialNote": "周星标增长 +14409",
+        "sortOrder": 7
+      },
+      {
+        "repoId": 897268988,
+        "fullName": "thesysdev/openui",
+        "editorialNote": "周星标增长 +12884",
+        "sortOrder": 8
+      },
+      {
+        "repoId": 1061953414,
+        "fullName": "anthropics/skills",
+        "editorialNote": "周星标增长 +11869",
+        "sortOrder": 9
+      },
+      {
+        "repoId": 1438623288,
+        "fullName": "heydamir/unslop",
+        "editorialNote": "周星标增长 +11864",
+        "sortOrder": 10
+      }
+    ],
+    "createdAt": "2026-12-30T05:29:33.450Z",
+    "updatedAt": "2026-12-30T05:29:33.450Z",
+    "publishedAt": "2026-12-30T05:29:33.450Z"
   }
 ]
