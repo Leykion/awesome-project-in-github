@@ -9,17 +9,17 @@
     "topRepos": [
       {
         "fullName": "firecrawl/firecrawl",
-        "stars": 228142,
-        "starsGained": 912
+        "stars": 228530,
+        "starsGained": 909
       },
       {
         "fullName": "DietrichGebert/ponytail",
-        "stars": 223732,
-        "starsGained": 21882
+        "stars": 223994,
+        "starsGained": 21805
       },
       {
         "fullName": "microsoft/markitdown",
-        "stars": 205992,
+        "stars": 206062,
         "starsGained": 0
       }
     ]
@@ -34,17 +34,17 @@
     "topRepos": [
       {
         "fullName": "meilisearch/meilisearch",
-        "stars": 60398,
+        "stars": 60401,
         "starsGained": 0
       },
       {
         "fullName": "milvus-io/milvus",
-        "stars": 46975,
+        "stars": 46972,
         "starsGained": 0
       },
       {
         "fullName": "volcengine/OpenViking",
-        "stars": 44363,
+        "stars": 44371,
         "starsGained": 0
       }
     ]
@@ -59,17 +59,17 @@
     "topRepos": [
       {
         "fullName": "NousResearch/hermes-agent",
-        "stars": 278750,
-        "starsGained": 12708
+        "stars": 278855,
+        "starsGained": 12631
       },
       {
         "fullName": "stablyai/orca",
-        "stars": 229671,
-        "starsGained": 82420
+        "stars": 230217,
+        "starsGained": 81861
       },
       {
         "fullName": "anthropics/claude-code",
-        "stars": 161192,
+        "stars": 161212,
         "starsGained": 0
       }
     ]
@@ -84,17 +84,17 @@
     "topRepos": [
       {
         "fullName": "scikit-learn/scikit-learn",
-        "stars": 68869,
+        "stars": 68877,
         "starsGained": 0
       },
       {
         "fullName": "ifixai-ai/iFixAi",
-        "stars": 47291,
+        "stars": 47293,
         "starsGained": 0
       },
       {
         "fullName": "vnpy/vnpy",
-        "stars": 46950,
+        "stars": 46948,
         "starsGained": 0
       }
     ]
@@ -105,22 +105,22 @@
     "description": "LLM 推理引擎和模型服务基础设施",
     "icon": "⚡",
     "sortOrder": 5,
-    "repoCount": 54,
+    "repoCount": 53,
     "topRepos": [
       {
         "fullName": "ggml-org/llama.cpp",
-        "stars": 141555,
-        "starsGained": 5327
+        "stars": 141601,
+        "starsGained": 5285
       },
       {
         "fullName": "vllm-project/vllm",
-        "stars": 100020,
+        "stars": 100050,
         "starsGained": 0
       },
       {
         "fullName": "Niko1221/Strata",
-        "stars": 72773,
-        "starsGained": 386
+        "stars": 72980,
+        "starsGained": 394
       }
     ]
   },
@@ -134,17 +134,17 @@
     "topRepos": [
       {
         "fullName": "morluto/rea",
-        "stars": 519266,
+        "stars": 519739,
         "starsGained": 0
       },
       {
         "fullName": "openclaw/openclaw",
-        "stars": 397248,
+        "stars": 397276,
         "starsGained": 0
       },
       {
         "fullName": "obra/superpowers",
-        "stars": 346911,
+        "stars": 347067,
         "starsGained": 0
       }
     ]
@@ -159,18 +159,18 @@
     "topRepos": [
       {
         "fullName": "huggingface/transformers",
-        "stars": 170608,
+        "stars": 170628,
         "starsGained": 0
       },
       {
         "fullName": "Comfy-Org/ComfyUI",
-        "stars": 154254,
+        "stars": 154327,
         "starsGained": 0
       },
       {
         "fullName": "openai/whisper",
-        "stars": 117251,
-        "starsGained": 1734
+        "stars": 117310,
+        "starsGained": 1738
       }
     ]
   },
@@ -184,8 +184,8 @@
     "topRepos": [
       {
         "fullName": "NVIDIA/SkillEvaluator",
-        "stars": 5695,
-        "starsGained": 153
+        "stars": 6003,
+        "starsGained": 177
       },
       {
         "fullName": "pacocartones/free-llm-api-hub",
@@ -204,17 +204,17 @@
     "topRepos": [
       {
         "fullName": "Significant-Gravitas/AutoGPT",
-        "stars": 188878,
+        "stars": 188880,
         "starsGained": 0
       },
       {
         "fullName": "f/prompts.chat",
-        "stars": 181927,
+        "stars": 181949,
         "starsGained": 0
       },
       {
         "fullName": "open-webui/open-webui",
-        "stars": 162670,
+        "stars": 162704,
         "starsGained": 0
       }
     ]
